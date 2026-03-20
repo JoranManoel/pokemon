@@ -1,0 +1,32 @@
+body{
+    margin: 0%;
+    padding: 1%;
+    color: white;
+    background: linear-gradient(to bottom, orange, yellow);
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+main{
+    margin: 1%;
+}
+img{
+    width: 300px;
+}
+.logo{
+    height: 80vh;
+    display: flex;
+    align-items: center;
+}
+.formulario{
+    text-align: center;
+    padding: 2%;
+}
+input{
+    margin: 10px;
+}
+.pokedex{
+    width: 50px;
+}
